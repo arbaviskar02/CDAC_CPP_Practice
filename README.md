@@ -24,3 +24,23 @@ Build all examples (requires make)
   make
 
 Repository structure
+
+Study schedule (first week)
+
+- Day 1: C++ basics — types, I/O, simple programs. Read `notes/Day1_full.md`, do `practice/day1_problems.md` and `practice/day1_mcq.md`.
+- Day 2: Control flow & loops — read Day2 notes and practice loop problems.
+- Day 3: for loops, arrays, strings — practice array algorithms.
+- Day 4: Strings advanced, 2D arrays, functions, structs.
+- Day 5: OOP basics (classes, constructors) and small projects.
+
+Testing and CI
+
+A GitHub Actions job is configured to compile all example .cpp files on push. This ensures code samples remain buildable.
+
+Contributing & workflow
+
+- I'll process daily lecture uploads and add cleaned notes, problems and solutions. If you want a branch + PR workflow for review, tell me and I'll switch.
+
+License
+
+This repository is available under the MIT License (see LICENSE).
